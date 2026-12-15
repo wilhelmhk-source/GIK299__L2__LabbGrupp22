@@ -106,6 +106,11 @@ while (true)
             break;
 
 
+        default:
+            Console.WriteLine("Ogiltigt alternativ. Vänlingen försök igen.");
+            break;
+
+
     }
 }
 //------------------------------------------------------------------------------------------------------------
