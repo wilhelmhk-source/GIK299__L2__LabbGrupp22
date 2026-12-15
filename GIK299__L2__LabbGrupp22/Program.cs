@@ -59,6 +59,8 @@ while (true)
     Console.WriteLine("User story 8: mata in en dag i maj och få dagens temperatur samt temperaturen dagen före och dagen efter.");
     Console.WriteLine("User story 9: få den vanligast förekommande temperaturen i maj.");
 
+    Console.Write("Välj ett alternativ mellan 1-9: ");
+
     string input = Console.ReadLine();
     switch (input)
     {
@@ -87,16 +89,25 @@ while (true)
             {
                 Console.WriteLine($"Temperaturen den {input} var {temperatur} grader.");
             }
+            break;
+
+        case "2":
+            {
+                int summa = 0;
+
+                foreach (int temp in temperaturerna.Values)
+                {
+                    summa += temp;
+                }
+
+                Console.WriteLine($"Totala summan är: {summa}");
+            }
+
+            break;
+
+
     }
 }
 //------------------------------------------------------------------------------------------------------------
 
 
-int summa = 0;
-
-foreach (int temp in temperaturerna.Values)
-{
-    summa += temp;
-}
-
-Console.WriteLine($"Totala summan är: { summa}");
