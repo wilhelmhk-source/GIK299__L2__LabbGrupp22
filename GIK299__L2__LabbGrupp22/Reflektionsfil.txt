@@ -1,0 +1,18 @@
+﻿## Reflektion – datastruktur och framtida utveckling
+
+I nuläget använder vårt program en datastruktur av fast storlek, vilket innebär att det inte går att lägga till eller ta bort dagar och temperaturer under programmets körning.
+Detta begränsar användarens möjlighet att analysera flera månader och få en större överblick över temperaturförändringar över tid.
+
+Eftersom vår nuvarande datastruktur redan innehåller information om både datum och temperatur, anser vi att en mer flexibel lista skulle vara en lämplig lösning.
+På så sätt skulle användaren kunna lägga till nya dagar och ange temperaturen för respektive dag. Det skulle även vara möjligt att lägga till funktionalitet för att ta bort
+tidigare registrerade temperaturer.
+
+Om användaren endast vill analysera en specifik månad skulle vi kunna använda en `foreach`-loop som går igenom huvudlistan och identifierar alla datum som tillhör den valda månaden.
+Dessa skulle sedan kunna läggas till i en temporär lista som används för att exempelvis beräkna medeltemperaturen samt den högsta och lägsta temperaturen. Efter analysen kan den
+temporära listan rensas utan att informationen i huvudlistan påverkas.
+
+Ett annat alternativ skulle vara att skapa en separat lista för varje månad. Vi anser dock att lösningen med en huvudlista och en temporär lista är enklare och mer flexibel, eftersom vi
+då inte behöver skapa en ny lista för varje månad.
+
+Genom att använda en dynamisk datastruktur i framtiden skulle programmet kunna hantera större mängder information och ge användaren större frihet att lägga till, ta bort och analysera
+temperaturer för olika tidsperioder.
